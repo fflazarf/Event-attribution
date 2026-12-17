@@ -1,0 +1,6 @@
+The probability ratio of the event occuring in 1951 and 2024 climates:  8.83 
+The 2.5% confidence level of the probability ratio:  6.07 
+The 97.5% confidence level of the probability ratio:   67.64 
+The return period of the event in the 2024 climate is 5.225139030475515
+The return period of the event in the 1951 climate is 46.139936331509354
+The temperature of the event is 33.78
